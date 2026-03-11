@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "site": "la-pe-pinie-re-fruitie-re-du-p",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
